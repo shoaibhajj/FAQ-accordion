@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  font-family: sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #311636;
+  font-size: 3rem;
+  font-weight: 800;
+  padding: 1rem;
+}
+
+/* Accordion styles */
+.accordion-item {
+  margin: 1rem 0;
+}
+
+.accordion-item .item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #311636;
+  font-weight: 600;
+  list-style: none; /* Removes default arrow in some browsers */
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.accordion-item .item:hover {
+  color: #ad28eb;
+}
+
+.accordion-item p {
+  color: #a6a1a7;
+  padding: 1rem 0.5rem;
+  line-height: 1.5;
+}
+
+.toggle-icon {
+  width: 30px;
+  height: 30px;
+  margin-left: 1rem;
+}
+
+hr {
+  opacity: 0.1;
+  margin: 0.5rem 0;
+}
+
+/* Remove default details marker */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+@media only screen and (max-width: 600px) {
+  .image {
+    background-image: url("assets/images/background-pattern-mobile.svg");
+  }
+  .wrapper {
+    width: 85vw;
+    top: 30%;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}
